@@ -12,7 +12,7 @@ Create virtual machine instances list section on account management page (Spence
 Create service to connect changes on frontend to the Trition DataCenter API(Alec)  
 Create service to connect account detail changes to PostgresSQL database (Matt)  
 
-# Timeline
+# Milestones and Timeline
 ## Milestones List  
   
 ### Basic Scaffolding Milestone  
@@ -27,7 +27,7 @@ The third milestone is to finish the more advanced sections of our web applicati
 ### Connections Milestone  
 The fourth milestone is to tie everything together by connecting the backend controllers to the Triton DataCenter API and a PostgresSQL database. This milestone is the final step to our application being usable. In this step, we will finish the backend service that connects the data from the frontend of our application and sends it to be saved in either Triton DataCenter or our PostgresSQL database.  
   
-# Timeline
+## Timeline
 |Task number|Task|Start Date|End Date|Milestone|Predecessor(s)|Spencer Effort|Matt Effort|Alec Effort|
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 |1|Research Triton DataCenter API endpoints|10/25/17|10/27/17|1|-|33%|33%|33%|
@@ -42,5 +42,5 @@ The fourth milestone is to tie everything together by connecting the backend con
 |11|Create service to connect changes on frontend to the Triton DataCenter API|12/18/17|12/22/17|4|5,6,7|15%|20%|65%|
 |12|Create service to connect account detail changes to PostgresSQL database|12/26/17|12/29/17|4|5,6,7|10%|75%|15%|
 
-# Effort Matrix
+## Effort Matrix
 ![Effort Matrix](https://github.com/dangelspencer/skyline/blob/master/timeline/effort_matrix.png)
