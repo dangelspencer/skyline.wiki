@@ -18,3 +18,16 @@
 #Second Semester - Project Execution
 ### Hour Estimation - To be updated upon completion
 | Task | Matt | Spencer | Alec |
+| --- | --- | --- | --- |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
+| Task | Matt | Spencer | Alec |
