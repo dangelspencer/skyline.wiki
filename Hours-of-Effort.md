@@ -19,15 +19,17 @@
 ### Hour Estimation - To be updated upon completion
 | Task | Matt | Spencer | Alec |
 | --- | --- | --- | --- |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
-| Task | Matt | Spencer | Alec |
+| Task 1 | 2 hours | 2 hours | 2 hours |
+| Task 2 | 1 hour | 1 hour | 1 hour |
+| Task 3 | 6 hours | 1 hour | 1 hour |
+| Task 4 | 1 hour | 6 hours | 1 hour |
+| Task 5 | 1/2 hour | 1/2 hour | 4 hours |
+| Task 6 | 1/2 hour | 4 hours | 1/2 hour |
+| Task 7 | 6 hours | 1 hour | 1 hour |
+| Task 8 | 1 hour | 1 hour | 6 hours |
+| Task 9 | 1 hour | 6 hours | 1 hour |
+| Task 10 | 6 hours | 1 hour | 1 hour |
+| Task 11 | 1 hour | 1 hour | 8 hours |
+| Task 12 | 1 hour | 8 hours | 1 hour |
+| Final Testing | 5 hours | 3 hours | 5 hours |
+| **Total** | **32 hours** | **35.5 hours** | **32.5 hours** |
