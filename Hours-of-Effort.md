@@ -15,7 +15,7 @@
 | Final Design Report | 2 hours | 2 hours | 1 hour |
 | **Total** | **15 hours** | **15 hours** | **8.5 hours** |
 
-#Second Semester - Project Execution
+# Second Semester - Project Execution
 ### Hour Estimation - To be updated upon completion
 | Task | Matt | Spencer | Alec |
 | --- | --- | --- | --- |
