@@ -3,9 +3,20 @@
 ***Note**: This user guide is a work in progress. We will be adding more to it as parts of the project are completed.*
 
 ## Viewing Virtual Machines
-Follow the steps [here]() to view a list of virtual machines attached to your account.
+Navigate to the virtual machine management page. Any virtual machines you have attached to your account will be displayed in the list. There are options to create a new virtual machine, change the power state of a virtual machine (start, stop, reboot), edit powered off machines, and delete virtual machines (there will be a confirmation modal for confirming this option).  
+
 
 ## Creating a Virtual Machine
 Follow the steps [here](https://github.com/dangelspencer/skyline/wiki/Creating-a-virtual-machine) to create a new virtual machine.
 
 ## FAQs
+* My virtual machine doesn’t appear to be running, but it says it is on?
+  * First, wait several minutes to allow the virtual machine to initialize fully. If after 5 minutes have passed, switch the virtual machine to off, and then refresh your browser page. When the page has refreshed, turn the virtual machine back on, and please give it a few more minutes to initialize. If at that point you are still unable to connect to your virtual machine, please contact support. 
+* Can I change the operating system on my virtual machine?
+  * No, once the virtual machine is created you are unable to change the operating system. You can delete or disable your virtual machine and create a new virtual machine with your desired operating system. You are able to change the specifications of your virtual machine at any time however, including RAM, CPU and adding additional storage drives.
+* Can I change the server that my virtual machines are hosted on?
+  * No, you cannot move virtual machines around. You would have to create a new virtual machine on another server from scratch.
+* Can I add multiple virtual machines at the same time?
+  * No, you are unable to batch add virtual machines at this time.
+* Can I make default virtual machine settings for future virtual machine additions?
+  * Yes, you can make default values for any of the configurable options for future virtual machine additions regardless of what server they are on.
