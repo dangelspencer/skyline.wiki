@@ -6,8 +6,7 @@
 4. [User Manual](https://github.com/dangelspencer/skyline/wiki/User-Guide)
 5. [Spring Final Presentation]()
 6. [Final Expo Poster]()
-7. Assessments
-    a. Initial Self-Assessments
-    b. Final Self-Assessments
+7a. Initial Self-Assessments()
+7b. Final Self-Assessments()
 8. [Summary of Hours and Justification](https://github.com/dangelspencer/skyline/wiki/Task-List-and-Timeline)
 9. [Budget](https://github.com/dangelspencer/skyline/wiki/Budget)
