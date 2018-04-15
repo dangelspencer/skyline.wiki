@@ -4,7 +4,7 @@
 
 ## Viewing Virtual Machines
 ![Virtual machine list page](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/virtual_machine_list.png)
-The virtual machine page displays a list of virtual machines created by the current user
+The virtual machine page displays a list of virtual machines created by the current user and some details for each machine including it's IP address, the machine type, and it's status.
 
 ![Virtual machine options](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/virtual_machine_options.png)
 For each virtual machine, there is a dropdown to access some actions, including starting the machine, stopping the machine, rebooting the machine, and deleting the machine. (NOTE: Deleting the virtual machine will remove it from the list)
@@ -18,6 +18,12 @@ For each virtual machine, there is a dropdown to access some actions, including 
 ![Create virtual machine page filled out](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/create_virtual_machine_page_filled_out.png)
 5. Check the virtual machines list page to see your new virtual machine. Click the "Start" icon to start the new vm.
 ![New virtual machine running](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/new_virtual_machine_running.png)
+
+## Editing your user account
+The user edit page allows you to change certain details about your account, such as your password, name, and email.
+![User edit page](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/user_edit_page.png)
+You can also upload ssh keys that will automatically be added to new virtual machines as you create them.
+![User ssh keys options](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/user_edit_with_ssh_key.png)
 
 ## FAQs
 * My virtual machine doesn’t appear to be running, but it says it is on?
