@@ -10,7 +10,14 @@ The virtual machine page displays a list of virtual machines created by the curr
 For each virtual machine, there is a dropdown to access some actions, including starting the machine, stopping the machine, rebooting the machine, and deleting the machine. (NOTE: Deleting the virtual machine will remove it from the list)
 
 ## Creating a Virtual Machine
-Follow the steps [here](https://github.com/dangelspencer/skyline/wiki/Creating-a-virtual-machine) to create a new virtual machine.
+1. Navigate to the virtual machine management page
+2. Click the add button in the top left hand corner  
+3. The create virtual machine page will open 
+![Create virtual machine page](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/create_virtual_machine_page.png)
+4. Enter the virtual machine name and select a package. Right now only lx containers and ubuntu images are supported.
+![Create virtual machine page filled out](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/create_virtual_machine_page_filled_out.png)
+5. Check the virtual machines list page to see your new virtual machine. Click the "Start" icon to start the new vm.
+![New virtual machine running](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/new_virtual_machine_running.png)
 
 ## FAQs
 * My virtual machine doesn’t appear to be running, but it says it is on?
