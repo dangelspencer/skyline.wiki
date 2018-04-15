@@ -7,5 +7,5 @@
 5. [Spring Final Presentation](https://github.com/dangelspencer/skyline/blob/master/final_presentation/Final%20Presentation%20-%20Skyline.pptx)
 6. [Final Expo Poster](https://github.com/dangelspencer/skyline/blob/master/poster/final_poster_skyline.pdf)
 7. [Assessments]()
-8. [Summary of Hours and Justification](https://github.com/dangelspencer/skyline/wiki/Task-List-and-Timeline)
+8. [Summary of Hours and Justification](https://github.com/dangelspencer/skyline/wiki/Summary-of-Hours-and-Justification)
 9. [Budget](https://github.com/dangelspencer/skyline/wiki/Budget)
