@@ -2,7 +2,7 @@
 
 1. [Project Description](https://github.com/dangelspencer/skyline/wiki/Project-Description)
 2. [User Interface Specification](https://github.com/dangelspencer/skyline/wiki/User-Stories-and-Design-Diagrams)
-3. [Test Plan and Results]()
+3. [Test Plan and Results](https://github.com/dangelspencer/skyline/wiki/Test-Plan-and-Results)
 4. [User Manual](https://github.com/dangelspencer/skyline/wiki/User-Guide)
 5. [Spring Final Presentation]()
 6. [Final Expo Poster]()
