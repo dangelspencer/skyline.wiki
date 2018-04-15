@@ -3,8 +3,11 @@
 ***Note**: This user guide is a work in progress. We will be adding more to it as parts of the project are completed.*
 
 ## Viewing Virtual Machines
-Navigate to the virtual machine management page. Any virtual machines you have attached to your account will be displayed in the list. There are options to create a new virtual machine, change the power state of a virtual machine (start, stop, reboot), edit powered off machines, and delete virtual machines (there will be a confirmation modal for confirming this option).  
+![Virtual machine list page](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/virtual_machine_list.png)
+The virtual machine page displays a list of virtual machines created by the current user
 
+![Virtual machine options](https://github.com/dangelspencer/skyline/blob/master/User%20Guide/virtual_machine_options.png)
+For each virtual machine, there is a dropdown to access some actions, including starting the machine, stopping the machine, rebooting the machine, and deleting the machine. (NOTE: Deleting the virtual machine will remove it from the list)
 
 ## Creating a Virtual Machine
 Follow the steps [here](https://github.com/dangelspencer/skyline/wiki/Creating-a-virtual-machine) to create a new virtual machine.
