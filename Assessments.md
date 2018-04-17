@@ -7,5 +7,5 @@
 
 ## Final Assessments
 * [Matt](https://github.com/dangelspencer/skyline/wiki/Final-Assessment---Matt)
-* [Spencer]()
+* [Spencer](https://github.com/dangelspencer/skyline/wiki/Final-Assessment---Spencer)
 * [Alec]()
