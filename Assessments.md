@@ -6,6 +6,6 @@
 * [Alec](https://github.com/dangelspencer/skyline/wiki/Self-Assessment-Essay:-Alec)
 
 ## Final Assessments
-* [Matt]()
+* [Matt](https://github.com/dangelspencer/skyline/wiki/Final-Assessment---Matt)
 * [Spencer]()
 * [Alec]()
