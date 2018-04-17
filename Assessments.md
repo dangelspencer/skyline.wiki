@@ -1,9 +1,9 @@
 # Assessments
 
 ## Initial Assessments
-* [Matt]()
-* [Spencer]()
-* [Alec]()
+* [Matt](https://github.com/dangelspencer/skyline/wiki/Self-Assessment-Essay:-Matt)
+* [Spencer](https://github.com/dangelspencer/skyline/wiki/Self-Assessment-Essay:-Spencer)
+* [Alec](https://github.com/dangelspencer/skyline/wiki/Self-Assessment-Essay:-Alec)
 
 ## Final Assessments
 * [Matt]()
